@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: #ffeef3; 
+}
+
+.calculator {
+  background: #f8c1d4; 
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  width: 340px;
+  margin: auto;
+}
+
+.display {
+  display: block;
+  width: 100%;
+  margin: 0 auto 20px;
+  height: 60px;
+  padding: 10px 15px;
+  font-size: 26px;
+  text-align: right;
+  border-radius: 12px;
+  border: 2px solid #f1a9c1;
+  background: #ffe6f0; 
+  color: #333;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  padding: 16px;
+  font-size: 20px;
+  border: none;
+  border-radius: 12px;
+  background: #f6a5c0; 
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button.operator {
+  background: #f48fb1; 
+}
+
+button.operator:hover {
+  background: #ec407a;
+}
+
+button.equal {
+  grid-column: span 4;
+  background: #e91e63; 
+  color: #fff;
+}
+
+button.equal:hover {
+  background: #d81b60;
+}
+
+@media screen and (max-width: 400px) {
+  .calculator {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .display {
+    font-size: 22px;
+    height: 50px;
+  }
+
+  button {
+    font-size: 18px;
+    padding: 14px;
+  }
+}
